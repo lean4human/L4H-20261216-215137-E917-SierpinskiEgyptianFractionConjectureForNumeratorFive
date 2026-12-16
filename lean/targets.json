@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-215137-E917-SierpinskiEgyptianFractionConjectureForNumeratorFive",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5a07b3cfdb79c1bffd8a2b2f4e103caf0f8a115f4eaa2095062ad0f7b1d4d985",
+      "source": {
+        "revision": "995e67efc6b54a26011059b9eaabd78dbd693c88",
+        "path": "README.md",
+        "sha256": "1a127447aec5e8d0e2743f962478aa4cfc168e51c7a452e7f8bd8ef0c65fc317",
+        "authors": [
+          "Wacław Sierpiński"
+        ],
+        "locator": "Palamà, p. 65, opening paragraph at equation (1) and footnote (1) citing Sierpiński’s 1956 paper. Palamà 论文第 65 页开头式（1）所在段及引用谢尔平斯基 1956 年论文的脚注（1）。",
+        "prior_credit": "Wacław Sierpiński proposed the conjecture in 1956. Giuseppe Palamà proved the congruence and finite-range results in Theorems 1 and 6. R. C. Vaughan’s fixed-numerator bound gives natural density zero for the exceptional denominators when the numerator is five."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 2$, there exist positive integers $x,y,z$ such that\n\n$$\\frac{5}{n}=\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}.$$\n\nThe denominators may repeat.",
+          "title": "Sierpiński’s Egyptian fraction conjecture for numerator five",
+          "value": "The formal statement fixes the lower endpoint and allows repeated denominators. A Lean proof or disproof would settle the claim for every denominator in its range."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，都存在正整数 $x,y,z$，使得\n\n$$\\frac{5}{n}=\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}.$$\n\n分母可以重复。",
+          "title": "谢尔平斯基关于分子为五的埃及分数猜想",
+          "value": "形式化明确了分母的下界，并允许重复使用分母。Lean 中的证明或否证可以判定原猜想的全称命题。"
+        }
+      }
+    }
+  }
 }
